@@ -9,3 +9,10 @@
 ## Ubuntu
 
 ...
+
+
+## zsh
+
+https://gist.github.com/kevin-smets/8568070
+
+Most of these be done in `apply.sh`
